@@ -1,0 +1,31 @@
+{
+  "name": "vitalia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "test": "npm run check && npm run preview && python3 test.py",
+    "start": "expo start",
+    "preview": "node build.mjs",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "expo": "^54.0.38",
+    "expo-image-picker": "^17.0.11",
+    "lucide-react": "^0.525.0",
+    "lucide-react-native": "^0.525.0",
+    "prettier": "^3.10.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-native": "^0.81.5",
+    "react-native-svg": "^15.12.1",
+    "react-native-web": "^0.21.4",
+    "typescript": "5.9"
+  }
+}
